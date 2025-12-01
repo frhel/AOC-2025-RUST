@@ -1,0 +1,15 @@
+[package]
+name = "aoc2025"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "aoc"
+path = "src/lib.rs"
+
+[[bin]]
+name = "aoc"
+path = "src/main.rs"
+
+[dependencies]
+regex = "1.12.2"

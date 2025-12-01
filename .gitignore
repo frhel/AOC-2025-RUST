@@ -1,0 +1,20 @@
+# Rust build artifacts
+/target/
+Cargo.lock
+*.rlib
+*.rmeta
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment variables (symlinked)
+.env
+
+# Claude files
+CLAUDE.md
+
+# Puzzle inputs (contains personal data)
+/inputs/
